@@ -1,0 +1,42 @@
+@keyframes bar1 {
+0%,
+100% {
+    height: 6px;
+}
+50% {
+    height: 16px;
+}
+}
+@keyframes bar2 {
+0%,
+100% {
+    height: 14px;
+}
+50% {
+    height: 4px;
+}
+}
+@keyframes bar3 {
+0%,
+100% {
+    height: 8px;
+}
+50% {
+    height: 18px;
+}
+}
+
+.bar {
+display: inline-block;
+width: 4px;
+border-radius: 2px;
+}
+.bar-1 {
+animation: bar1 0.9s ease-in-out infinite;
+}
+.bar-2 {
+animation: bar2 0.9s ease-in-out infinite 0.15s;
+}
+.bar-3 {
+animation: bar3 0.9s ease-in-out infinite 0.3s;
+}

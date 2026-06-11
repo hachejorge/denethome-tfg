@@ -1,0 +1,197 @@
+{
+  "NAV": {
+    "DASHBOARD": "RESUMEN",
+    "DEVICES": "DISPOSITIVOS",
+    "THREATS": "AMENAZAS",
+    "SETTINGS": "CONFIGURACIÓN"
+  },
+  "DASHBOARD": {
+    "HEALTH": "SALUD DE LA RED",
+    "HEALTH_DESCRIPTION": "La salud de la red se calcula a partir de varios factores, incluyendo el porcentaje de dispositivos activos, el nivel de amenazas detectadas, la cantidad de IPs críticas, el porcentaje de dispositivos identificados y el equilibrio del tráfico. Cada uno de estos factores contribuye a una puntuación general que refleja el estado actual de tu red.",
+    "HEALTH_PERCENTAGE": "% de salud de red",
+    "HEALTH_MSG_CRITICAL": "Red en estado crítico. Revisa los dispositivos activos y las amanezas detectadas.",
+    "HEALTH_MSG_BAD": "Red con problemas graves. Prioriza la revisión de dispositivos activos y amenazas detectadas.",
+    "HEALTH_MSG_FAIR": "Red inestable. El estado de la red no es tan óptimo como debería.",
+    "HEALTH_MSG_GOOD": "Red en buen estado. El estado de la red es aceptable.",
+    "HEALTH_MSG_PERFECT": "Red en perfecto estado. Todos los dispositivos operan con normalidad.",
+    "HEALTH_DETAIL": {
+      "ALL_GOOD": "Todos los sistemas operan dentro de los parámetros normales.",
+
+      "ACTIVE": {
+        "SOFT":     "La tasa de dispositivos activos es algo inferior a todos los dispositivos registrados. No es nada preocupante.",
+        "BAD":      "Un número significativo de dispositivos no están activos. Revísalos, si no prevees próximas reconexiones elimínalos.",
+        "CRITICAL": "El número de dispositivos no activos es muy alto. ¿Hay algún dispositivo conectado a la red?."
+      },
+      "THREAT": {
+        "SOFT":     "El riesgo medio de conexiones de tus dispositivos es moderado. Mantén la vigilancia.",
+        "BAD":      "La actividad de amenazas está elevada. Revisa el apartado de amenazas con urgencia.",
+        "CRITICAL": "Nivel de amenaza crítico. La red podría estar bajo ataque activo."
+      },
+      "CRITICAL": {
+        "SOFT":     "Hay algunas IPs críticas detectadas. Revisa los detalles de las amenazas.",
+        "BAD":      "La cantidad de IPs críticas es preocupante. Prioriza su análisis y mitigación.",
+        "CRITICAL": "La red está expuesta a riesgos críticos. Toma medidas inmediatas."
+      },
+      "KNOWN": {
+        "SOFT":     "La cobertura de dispositivos identificados podría mejorar. Intenta asignar nombres y tipos a los dispositivos desconocidos.",
+        "BAD":      "Varios dispositivos siguen sin registrar. Por favor, intenta identificarlos.",
+        "CRITICAL": "La mayoría de dispositivos son desconocidos. Por favor, procura revisarlos e identificarlos."
+      },
+      "TRAFFIC": {
+        "SOFT":     "Los patrones de tráfico muestran pequeñas anomalías.",
+        "BAD":      "Volumen de tráfico inusual detectado. Permanece alerta.",
+        "CRITICAL": "Tráfico críticamente anómalo. Posible ataque DDoS o brecha en curso."
+      }
+    },
+    "DEVICES": "DISPOSITIVOS",
+    "ACTIVE": "Activos",
+    "DEVICES_ACTIVE": "dispositivos activos",
+    "DEVICES_ACTIVE_LABEL": "Activos",
+    "DEVICES_INACTIVE_LABEL": "Inactivos",
+    "DEVICES_LOCAL_MAC_ONE":   "dispositivo con MAC administrada localmente",
+    "DEVICES_LOCAL_MAC_OTHER": "dispositivos con MAC administrada localmente",
+    "DEVICES_UNKNOWN_ONE": "dispositivo desconocido",
+    "DEVICES_UNKNOWN_OTHER": "dispositivos desconocidos",
+    "DEVICES_UNKNOWN_INFO": "El sistema considerará a un dispositivo desconocido si no tiene nombre ni tipo asignado.",
+    "DEVICES_TOP_VENDOR_ONE": "dispositivo del fabricante",
+    "DEVICES_TOP_VENDOR_OTHER": "dispositivos del fabricante",
+    "DEVICES_MOST_COMMON_TYPE_ONE": "dispositivo de tipo",
+    "DEVICES_MOST_COMMON_TYPE_OTHER": "dispositivos de tipo",
+    "DEVICES_LOCAL_ADMIN_INFO": "Tener una MAC administrada localmente significa que el dispositivo ha oculta su dirección MAC real por motivos de privacidad.",
+    "THREATS": "AMENAZAS",
+    "NET_TOTAL_TRAFFIC": "TRÁFICO TOTAL DE LA RED",
+    "NET_TOTAL_TRAFFIC_IN": "Tráfico entrante",
+    "NET_TOTAL_TRAFFIC_OUT": "Tráfico saliente",
+    "HEALTH_METRIC_ACTIVE":   "Dispositivos activos",
+    "HEALTH_METRIC_THREAT":   "Salud frente a amenazas",
+    "HEALTH_METRIC_CRITICAL": "Ausencia de IPs críticas",
+    "HEALTH_METRIC_KNOWN":    "Dispositivos identificados",
+    "HEALTH_METRIC_TRAFFIC":  "Equilibrio de tráfico"
+  },
+  "DEVICES": {
+    "TITLE": "LISTA DE DISPOSITIVOS",
+    "FILTERS": {
+      "RESET": "Restablecer",
+      "ALL": "Todos",
+      "LABELS": {
+        "STATUS": "Estado",
+        "ADMIN": "Administración",
+        "KNOWN": "Conocido"
+      },
+      "STATUS": { "ACTIVE": "Activos", "INACTIVE": "Inactivos" },
+      "ADMIN": { "LOCAL": "Localmente", "UNIVERSAL": "Universalmente" },
+      "KNOWN": { "KNOWN": "Conocidos", "UNKNOWN": "Desconocidos" }
+    },
+    "ITEM": {
+      "UNKNOWN_DEVICE": "Dispositivo desconocido",
+      "UNKNOWN_MAC": "Desconocida",
+      "IP": "IP",
+      "MAC": "MAC",
+      "ADMIN_UNIVERSAL": "Admin. Universalmente",
+      "ADMIN_LOCAL": "Admin. Localmente",
+      "VENDOR": "Fabricante",
+      "ACTIVE": "Activo",
+      "LAST_SEEN": "Última vez",
+      "FIRST_SEEN": "Primera vez",
+      "UNKNOWN_VENDOR": "Desconocido",
+      "UNKNOWN_TOOLTIP": "Dispositivo no registrado previamente, clica en el check de al lado para marcarlo como conocido",
+      "CHECK_KNOWN": "Marcar como conocido"
+    },
+    "EDIT": {
+      "TITLE": "Editando ",
+      "NAME": "Nombre",
+      "TYPE": "Tipo",
+      "SAVE": "Guardar",
+      "SAVING": "Guardando",
+      "TYPES": {
+        "UNKNOWN": "Desconocido",
+        "SMARTPHONE": "Smartphone",
+        "TABLET": "Tablet",
+        "LAPTOP": "Portátil",
+        "COMPUTER": "Ordenador",
+        "GAMING_CONSOLE": "Consola",
+        "IOT": "Dispositivo IoT",
+        "ROUTER": "Router",
+        "WIFI_EXTENDER": "Repetidor WiFi"
+      }
+    },
+    "DELETE": {
+      "TITLE": "¿Quieres eliminar el registro del dispositivo ",
+      "DELETE": "Eliminar",
+      "DESCRIPTION": "El registro del disposistivo desaparecerá del sistema. Si se vuelve a conectar a la red su nombre y tipo registrado previamente no se guardará"
+    },
+    "DELETE_SUCCESS": "Dispositivo eliminado correctamente",
+    "DELETE_ERROR": "Error al eliminar el dispositivo. Por favor, inténtalo de nuevo.",
+    "UPDATE_SUCCESS": "Dispositivo actualizado correctamente",
+    "UPDATE_ERROR": "Error al actualizar el dispositivo. Por favor, inténtalo de nuevo.",
+    "EMPTY": "No se han encontrado dispositivos que encajen con el filtro"
+  },
+  "THREATS": {
+    "TITLE": "LISTA DE AMENAZAS",
+    "STATS": {
+      "TOTAL": "IPs analizadas",
+      "AVG_RISK": "Riesgo medio",
+      "CRITICAL": "IPs críticas",
+      "BY_RISK": "Distribución por riesgo",
+      "TOP_DOMAINS": "Dominios más frecuentes",
+      "TOP_COUNTRIES": "Países más frecuentes"
+    },
+    "ITEM": {
+      "IP": "Dirección IP",
+      "UNKNOWN_DOMAIN": "Dominio desconocido",
+      "UNKNOWN_COUNTRY": "País desconocido",
+      "ABUSE_SCORE": "Abuse Score",
+      "REPORTS": "Reportes",
+      "REPUTATION": "Reputación",
+      "MALICIOUS": "Malicioso",
+      "SUSPICIOUS": "Sospechoso",
+      "HARMLESS": "Limpio",
+      "UNDETECTED": "Sin detectar",
+      "NO_FLAGS": "Sin flags detectados"
+    },
+    "NEUTRINO": {
+      "MALWARE": "Malware",
+      "EXPLOIT_BOT": "Exploit Bot",
+      "HIJACKED": "Secuestrado",
+      "SPYWARE": "Spyware",
+      "TOR": "Nodo TOR",
+      "BOT": "Bot",
+      "PROXY": "Proxy",
+      "VPN": "VPN",
+      "SPAM_BOT": "Spam Bot"
+    },
+    "RISK": {
+      "LOW":        "Riesgo bajo",
+      "SUSPICIOUS": "Sospechoso leve",
+      "MEDIUM":     "Riesgo medio",
+      "HIGH":       "Riesgo alto",
+      "CRITICAL":   "Amenaza crítica"
+    },
+    "EMPTY": "No se detectado ninguna IP en el tráfico reciente"
+  },
+  "SETTINGS": {
+    "TITLE": "CONFIGURACIÓN",
+    "NOTIFICATIONS": "Sistema de notificaciones",
+    "METHODS": "Métodos de notificación",
+    "EMAIL": "Correo electrónico",
+    "TELEGRAM": "Telegram",
+    "EMAIL_DIRECCTION": "Dirección de correo electrónico",
+    "TELEGRAM_CHAT_ID": "ID de chat de Telegram",
+    "TELEGRAM_CHAT_ID_TOOLTIP": "Para obtener el ID de chat de Telegram, inicia una conversación con el bot @userinfobot y envíale el mensaje /start. El bot te responderá con tu ID de chat.",
+    "ALERTS": "Alertas",
+    "ALERTS_OPTIONS": {
+      "HEALTH_SUMMARY": "Resumen diario del sistema",
+      "IP_THREAT": "Detección de IP de alto riesgo",
+      "NEW_DEVICE": "Conexión de nuevo dispositivo",
+      "TOO_MUCH_TRAFFIC": "Consumo de ancho de banda elevado"
+    },
+    "SAVE": "Configuración guardada",
+    "SAVE_ERROR": "Error al guardar la configuración. Por favor, inténtalo de nuevo.",
+    "LANGUAGE": "Idioma",
+    "LANGUAGE_SUBTITLE": "Selecciona el idioma de la interfaz",
+    "LANGUAGE_OPTIONS": {
+      "ENGLISH": "Inglés",
+      "SPANISH": "Español"
+    }
+  }
+}

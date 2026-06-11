@@ -1,0 +1,197 @@
+{
+  "NAV": {
+    "DASHBOARD": "SUMMARY",
+    "DEVICES": "DEVICES",
+    "THREATS": "THREATS",
+    "SETTINGS": "SETTINGS"
+  },
+  "DASHBOARD": {
+    "HEALTH": "NETWORK HEALTH",
+    "HEALTH_DESCRIPTION": "Network health is calculated based on several factors, including the percentage of active devices, the level of detected threats, the number of critical IPs, the percentage of identified devices, and traffic balance. Each of these factors contributes to an overall score that reflects the current state of your network.",
+    "HEALTH_PERCENTAGE": "% Network health",
+    "HEALTH_MSG_CRITICAL": "Critical network state. Check active devices and detected threats.",
+    "HEALTH_MSG_BAD": "Severe network issues. Prioritize reviewing active devices and detected threats.",
+    "HEALTH_MSG_FAIR": "Unstable network. The network state is not as optimal as it should be.",
+    "HEALTH_MSG_GOOD": "Good network state. The network is performing acceptably.",
+    "HEALTH_MSG_PERFECT": "Perfect network state. All devices are operating normally.",
+    "HEALTH_DETAIL": {
+      "ALL_GOOD": "All systems are operating within normal parameters.",
+
+      "ACTIVE": {
+        "SOFT": "The active device rate is slightly lower than all registered devices. This is not a major concern.",
+        "BAD": "A significant number of devices are not active. Review them; if no reconnection is expected, consider removing them.",
+        "CRITICAL": "The number of inactive devices is very high. Are there any devices connected to the network?"
+      },
+      "THREAT": {
+        "SOFT": "The average risk level of your device connections is moderate. Stay alert.",
+        "BAD": "Threat activity is elevated. Review the threats section urgently.",
+        "CRITICAL": "Critical threat level. The network may be under active attack."
+      },
+      "CRITICAL": {
+        "SOFT": "Some critical IPs have been detected. Review threat details.",
+        "BAD": "The number of critical IPs is concerning. Prioritize analysis and mitigation.",
+        "CRITICAL": "The network is exposed to critical risks. Take immediate action."
+      },
+      "KNOWN": {
+        "SOFT": "Device identification coverage could be improved. Try assigning names and types to unknown devices.",
+        "BAD": "Several devices are still unregistered. Please try to identify them.",
+        "CRITICAL": "Most devices are unknown. Please review and identify them."
+      },
+      "TRAFFIC": {
+        "SOFT": "Traffic patterns show minor anomalies.",
+        "BAD": "Unusual traffic volume detected. Stay alert.",
+        "CRITICAL": "Critically anomalous traffic. Possible DDoS attack or ongoing breach."
+      }
+    },
+    "DEVICES": "DEVICES",
+    "ACTIVE": "Active",
+    "DEVICES_ACTIVE": "active devices",
+    "DEVICES_ACTIVE_LABEL": "Active",
+    "DEVICES_INACTIVE_LABEL": "Inactive",
+    "DEVICES_LOCAL_MAC_ONE": "locally administered MAC device",
+    "DEVICES_LOCAL_MAC_OTHER": "locally administered MAC devices",
+    "DEVICES_UNKNOWN_ONE": "unknown device",
+    "DEVICES_UNKNOWN_OTHER": "unknown devices",
+    "DEVICES_UNKNOWN_INFO": "The system will consider a device unknown if it has no assigned name or type.",
+    "DEVICES_TOP_VENDOR_ONE": "device from vendor",
+    "DEVICES_TOP_VENDOR_OTHER": "devices from vendor",
+    "DEVICES_MOST_COMMON_TYPE_ONE": "device of type",
+    "DEVICES_MOST_COMMON_TYPE_OTHER": "devices of type",
+    "DEVICES_LOCAL_ADMIN_INFO": "Having a locally administered MAC means the device has hidden its real MAC address for privacy reasons.",
+    "THREATS": "THREATS",
+    "NET_TOTAL_TRAFFIC": "TOTAL NETWORK TRAFFIC",
+    "NET_TOTAL_TRAFFIC_IN": "Inbound traffic",
+    "NET_TOTAL_TRAFFIC_OUT": "Outbound traffic",
+    "HEALTH_METRIC_ACTIVE": "Active devices",
+    "HEALTH_METRIC_THREAT": "Threat health",
+    "HEALTH_METRIC_CRITICAL": "Absence of critical IPs",
+    "HEALTH_METRIC_KNOWN": "Identified devices",
+    "HEALTH_METRIC_TRAFFIC": "Traffic balance"
+  },
+  "DEVICES": {
+    "TITLE": "DEVICE LIST",
+    "FILTERS": {
+      "RESET": "Reset",
+      "ALL": "All",
+      "LABELS": {
+        "STATUS": "Status",
+        "ADMIN": "Administration",
+        "KNOWN": "Known"
+      },
+      "STATUS": { "ACTIVE": "Active", "INACTIVE": "Inactive" },
+      "ADMIN": { "LOCAL": "Locally", "UNIVERSAL": "Universally" },
+      "KNOWN": { "KNOWN": "Known", "UNKNOWN": "Unknown" }
+    },
+    "ITEM": {
+      "UNKNOWN_DEVICE": "Unknown device",
+      "UNKNOWN_MAC": "Unknown",
+      "IP": "IP",
+      "MAC": "MAC",
+      "ADMIN_UNIVERSAL": "Universally Administered",
+      "ADMIN_LOCAL": "Locally Administered",
+      "VENDOR": "Manufacturer",
+      "ACTIVE": "Active",
+      "LAST_SEEN": "Last seen",
+      "FIRST_SEEN": "First seen",
+      "UNKNOWN_VENDOR": "Unknown",
+      "UNKNOWN_TOOLTIP": "Device not previously registered, click the checkbox on the right to mark it as known",
+      "CHECK_KNOWN": "Mark as known"
+    },
+    "EDIT": {
+      "TITLE": "Editing ",
+      "NAME": "Name",
+      "TYPE": "Type",
+      "SAVE": "Save",
+      "SAVING": "Saving",
+      "TYPES": {
+        "UNKNOWN": "Unknown",
+        "SMARTPHONE": "Smartphone",
+        "TABLET": "Tablet",
+        "LAPTOP": "Laptop",
+        "COMPUTER": "Computer",
+        "GAMING_CONSOLE": "Gaming console",
+        "IOT": "IoT device",
+        "ROUTER": "Router",
+        "WIFI_EXTENDER": "WiFi extender"
+      }
+    },
+    "DELETE": {
+      "TITLE": "Do you want to delete the device record ",
+      "DELETE": "Delete",
+      "DESCRIPTION": "The device record will be removed from the system. If it reconnects to the network, its previously registered name and type will not be saved."
+    },
+    "DELETE_SUCCESS": "Device deleted successfully",
+    "DELETE_ERROR": "Error deleting device. Please try again.",
+    "UPDATE_SUCCESS": "Device updated successfully",
+    "UPDATE_ERROR": "Error updating device. Please try again.",
+    "EMPTY": "No devices found matching the filter"
+  },
+  "THREATS": {
+    "TITLE": "THREATS LIST",
+    "STATS": {
+      "TOTAL": "IPs analyzed",
+      "AVG_RISK": "Average risk",
+      "CRITICAL": "Critical IPs",
+      "BY_RISK": "Risk distribution",
+      "TOP_DOMAINS": "Most frequent domains",
+      "TOP_COUNTRIES": "Most frequent countries"
+    },
+    "ITEM": {
+      "IP": "IP address",
+      "UNKNOWN_DOMAIN": "Unknown domain",
+      "UNKNOWN_COUNTRY": "Unknown country",
+      "ABUSE_SCORE": "Abuse Score",
+      "REPORTS": "Reports",
+      "REPUTATION": "Reputation",
+      "MALICIOUS": "Malicious",
+      "SUSPICIOUS": "Suspicious",
+      "HARMLESS": "Clean",
+      "UNDETECTED": "Undetected",
+      "NO_FLAGS": "No flags detected"
+    },
+    "NEUTRINO": {
+      "MALWARE": "Malware",
+      "EXPLOIT_BOT": "Exploit Bot",
+      "HIJACKED": "Hijacked",
+      "SPYWARE": "Spyware",
+      "TOR": "TOR Node",
+      "BOT": "Bot",
+      "PROXY": "Proxy",
+      "VPN": "VPN",
+      "SPAM_BOT": "Spam Bot"
+    },
+    "RISK": {
+      "LOW": "Low risk",
+      "SUSPICIOUS": "Slightly suspicious",
+      "MEDIUM": "Medium risk",
+      "HIGH": "High risk",
+      "CRITICAL": "Critical threat"
+    },
+    "EMPTY": "No IPs detected in recent traffic"
+  },
+  "SETTINGS": {
+    "TITLE": "SETTINGS",
+    "NOTIFICATIONS": "Notification system",
+    "METHODS": "Notification methods",
+    "EMAIL": "Email",
+    "TELEGRAM": "Telegram",
+    "EMAIL_DIRECCTION": "Email address",
+    "TELEGRAM_CHAT_ID": "Telegram chat ID",
+    "TELEGRAM_CHAT_ID_TOOLTIP": "To obtain the Telegram chat ID, start a conversation with the @userinfobot and send it the message /start. The bot will respond with your chat ID.",
+    "ALERTS": "Alerts",
+    "ALERTS_OPTIONS": {
+      "HEALTH_SUMMARY": "Daily system summary",
+      "IP_THREAT": "High-risk IP detection",
+      "NEW_DEVICE": "New device connection",
+      "TOO_MUCH_TRAFFIC": "High bandwidth usage"
+    },
+    "SAVE": "Settings saved",
+    "SAVE_ERROR": "Error saving settings. Please try again.",
+    "LANGUAGE": "Language",
+    "LANGUAGE_SUBTITLE": "Select the interface language",
+    "LANGUAGE_OPTIONS": {
+      "ENGLISH": "English",
+      "SPANISH": "Spanish"
+    }
+  }
+}

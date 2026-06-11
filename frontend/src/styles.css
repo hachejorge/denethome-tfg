@@ -1,0 +1,27 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import 'tailwindcss';
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+
+body {
+  font-family: 'Amaranth', sans-serif;
+}
+
+:root {
+  --bg-color: #1e1e1e;
+  --text-color: #ffffff;
+  --primary-color: #081047; /* level 3 */
+
+  --primary-light-color: #A9BCD0; /* level 1 */
+  --primary-semilight-color: #58A4B0; /* level 2 */
+  --primary-semidark-color: #373F51; /* level 4 */
+  --primary-dark-color: #1B1B1E; /* level 5 */
+}
+
+.glass-card {
+  @apply bg-white/20 backdrop-blur-[2px] p-3 rounded-xl;
+}
+
+.over-glass-class {
+  @apply bg-gray-300/30 p-3 rounded-md
+}

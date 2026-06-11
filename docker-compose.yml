@@ -1,0 +1,49 @@
+services:
+    agent:
+        build:
+            context: .
+            dockerfile: docker/agent.Dockerfile
+        restart: unless-stopped
+        env_file: .env
+        # Necesario para captura de paquetes y ARP
+        network_mode: host
+        privileged: true
+        cap_add:
+            - NET_ADMIN
+            - NET_RAW
+        volumes:
+            - sqlite-data:/app/var
+        depends_on:
+            - api
+
+    api:
+        build:
+            context: .
+            dockerfile: docker/api.Dockerfile
+        restart: unless-stopped
+        env_file: .env
+        ports:
+            - "8080:8080"
+        volumes:
+            - sqlite-data:/app/var
+        networks:
+            - app-net
+
+    frontend:
+        build:
+            context: .
+            dockerfile: docker/frontend.Dockerfile
+        restart: unless-stopped
+        ports:
+            - "80:80"
+        networks:
+            - app-net
+        depends_on:
+            - api
+
+volumes:
+    sqlite-data: # volumen compartido para el .db entre agente y API
+
+networks:
+    app-net:
+        driver: bridge
