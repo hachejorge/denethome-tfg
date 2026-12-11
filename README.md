@@ -260,7 +260,7 @@ http://192.168.1.100
 
 ---
 
-## Arquitectura
+## Arquitectura [![Diagrama de aquitectura](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/hachejorge/denethome-tfg?utm_source=readme&utm_medium=badge)
 
 El sistema está compuesto por tres servicios principales:
 
